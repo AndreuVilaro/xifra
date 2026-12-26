@@ -1,0 +1,1 @@
+!function(){var _={72947:function(){Office.onReady(function(){})}},e={};function c(u){var d=e[u];if(d!==void 0)return d.exports;var o=e[u]={exports:{}};return _[u](o,o.exports,c),o.exports}!function(){"use strict";c(72947)}()}();

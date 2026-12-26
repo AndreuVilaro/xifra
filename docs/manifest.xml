@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<OfficeApp xmlns="http://schemas.microsoft.com/office/appforoffice/1.1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:bt="http://schemas.microsoft.com/office/officeappbasictypes/1.0" xmlns:ov="http://schemas.microsoft.com/office/taskpaneappversionoverrides" xsi:type="TaskPaneApp">
+  <Id>b2a0fb44-5e41-4a3b-9595-6975d86aac44</Id>
+  <Version>1.0.5.0</Version>
+  <ProviderName>Xifra</ProviderName>
+  <DefaultLocale>ca-ES</DefaultLocale>
+  <DisplayName DefaultValue="Xifra"/>
+  <Description DefaultValue="Xifra i desxifra columnes en una còpia o al llibre actual."/>
+  <IconUrl DefaultValue="https://andreuvilaro.github.io/xifra/assets/xifra-lock-v03-32.png"/>
+  <HighResolutionIconUrl DefaultValue="https://andreuvilaro.github.io/xifra/assets/xifra-lock-v03-64.png"/>
+  <SupportUrl DefaultValue="https://andreuvilaro.github.io/xifra/index.html"/>
+  <AppDomains>
+    <AppDomain>https://andreuvilaro.github.io</AppDomain>
+  </AppDomains>
+  <Hosts>
+    <Host Name="Workbook"/>
+  </Hosts>
+  <DefaultSettings>
+    <SourceLocation DefaultValue="https://andreuvilaro.github.io/xifra/taskpane.html?v=100"/>
+  </DefaultSettings>
+  <Permissions>ReadWriteDocument</Permissions>
+  <VersionOverrides xmlns="http://schemas.microsoft.com/office/taskpaneappversionoverrides" xsi:type="VersionOverridesV1_0">
+    <Hosts>
+      <Host xsi:type="Workbook">
+        <DesktopFormFactor>
+          
+          <FunctionFile resid="Commands.Url"/>
+          <ExtensionPoint xsi:type="PrimaryCommandSurface">
+            <CustomTab id="XifraTab">
+              <Group id="CommandsGroup">
+                <Label resid="CommandsGroup.Label"/>
+                <Icon>
+                  <bt:Image size="16" resid="Icon.16x16"/>
+                  <bt:Image size="32" resid="Icon.32x32"/>
+                  <bt:Image size="80" resid="Icon.80x80"/>
+                </Icon>
+                <Control xsi:type="Button" id="TaskpaneButton">
+                  <Label resid="TaskpaneButton.Label"/>
+                  <Supertip>
+                    <Title resid="TaskpaneButton.Label"/>
+                    <Description resid="TaskpaneButton.Tooltip"/>
+                  </Supertip>
+                  <Icon>
+                    <bt:Image size="16" resid="Icon.16x16"/>
+                    <bt:Image size="32" resid="Icon.32x32"/>
+                    <bt:Image size="80" resid="Icon.80x80"/>
+                  </Icon>
+                  <Action xsi:type="ShowTaskpane">
+                    <TaskpaneId>ButtonId1</TaskpaneId>
+                    <SourceLocation resid="Taskpane.Url"/>
+                  </Action>
+                </Control>
+        <Control xsi:type="Button" id="RestoreButton">
+                  <Label resid="RestoreButton.Label"/>
+                  <Supertip>
+                    <Title resid="RestoreButton.Label"/>
+                    <Description resid="RestoreButton.Tooltip"/>
+                  </Supertip>
+                  <Icon>
+                    <bt:Image size="16" resid="Open.16x16"/>
+                    <bt:Image size="32" resid="Open.32x32"/>
+                    <bt:Image size="80" resid="Open.80x80"/>
+                  </Icon>
+                  <Action xsi:type="ShowTaskpane">
+                    <TaskpaneId>ButtonId2</TaskpaneId>
+                    <SourceLocation resid="Restore.Url"/>
+                  </Action>
+                </Control>
+              </Group>
+            <Label resid="Xifra.Label"/>
+            </CustomTab>
+          </ExtensionPoint>
+        </DesktopFormFactor>
+      </Host>
+    </Hosts>
+    <Resources>
+      <bt:Images>
+        <bt:Image id="Icon.16x16" DefaultValue="https://andreuvilaro.github.io/xifra/assets/xifra-lock-v03-16.png"/>
+        <bt:Image id="Icon.32x32" DefaultValue="https://andreuvilaro.github.io/xifra/assets/xifra-lock-v03-32.png"/>
+        <bt:Image id="Icon.80x80" DefaultValue="https://andreuvilaro.github.io/xifra/assets/xifra-lock-v03-80.png"/>
+        <bt:Image id="Open.16x16" DefaultValue="https://andreuvilaro.github.io/xifra/assets/xifra-unlock-v03-16.png"/>
+        <bt:Image id="Open.32x32" DefaultValue="https://andreuvilaro.github.io/xifra/assets/xifra-unlock-v03-32.png"/>
+        <bt:Image id="Open.80x80" DefaultValue="https://andreuvilaro.github.io/xifra/assets/xifra-unlock-v03-80.png"/>
+      </bt:Images>
+      <bt:Urls>
+        <bt:Url id="Commands.Url" DefaultValue="https://andreuvilaro.github.io/xifra/commands.html"/>
+        <bt:Url id="Taskpane.Url" DefaultValue="https://andreuvilaro.github.io/xifra/taskpane.html?v=100"/>
+        <bt:Url id="Restore.Url" DefaultValue="https://andreuvilaro.github.io/xifra/taskpane.html?v=100&amp;mode=restore"/>
+      </bt:Urls>
+      <bt:ShortStrings>
+        <bt:String id="Xifra.Label" DefaultValue="Xifra"/>
+        <bt:String id="CommandsGroup.Label" DefaultValue="Protecció de dades"/>
+        <bt:String id="TaskpaneButton.Label" DefaultValue="Xifrar"/>
+        <bt:String id="RestoreButton.Label" DefaultValue="Desxifrar"/>
+      </bt:ShortStrings>
+      <bt:LongStrings>
+        <bt:String id="TaskpaneButton.Tooltip" DefaultValue="Xifra les columnes que seleccionis."/>
+        <bt:String id="RestoreButton.Tooltip" DefaultValue="Recupera els valors originals de les columnes seleccionades."/>
+      </bt:LongStrings>
+    </Resources>
+  </VersionOverrides>
+</OfficeApp>
